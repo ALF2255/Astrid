@@ -1,4 +1,4 @@
-# Astrid 1.5
+# Astrid 1.9.3
 
 Sprechender und singender Avatar in einer einzigen HTML-Datei. Lippen, Augen, Brauen und Kopf folgen dem Ton.
 
@@ -9,23 +9,29 @@ Sprechender und singender Avatar in einer einzigen HTML-Datei. Lippen, Augen, Br
 - In Chrome oder Edge auf „Astrid als App installieren“ tippen, oder im Browser-Menü „App installieren“ wählen.
 - Die Begrüßung läuft danach auch ohne Internet. Die Stimmtrennung (rund 34 MB) wird beim ersten Lied geladen und dann gespeichert.
 
-**Als einzelne Datei:** `Astrid_1_5.html` herunterladen und am PC in Chrome oder Edge öffnen.
+**Als einzelne Datei:** `Astrid_1_9_3.html` herunterladen und am PC in Chrome oder Edge öffnen.
 
 ## Tonquellen
 
 - **Audio öffnen:** MP3, WAV, M4A, OGG
+- **Musikordner:** ganzen Ordner samt Unterordnern abspielen, mit Titelliste, Zufall und Wiederholen
 - **Mikrofon:** live mitsprechen oder mitsingen
 - **Tab-Ton:** Ton eines anderen Browser-Tabs, nur am PC in Chrome oder Edge
-- **Text:** Vorlesen mit einer Systemstimme
+- **Text:** Vorlesen mit einer Stimme, die auf dem Gerät gespeichert ist
 
-Die Stimmtrennung läuft auf dem eigenen Gerät. Die Option „Auch auf Worte achten“ und manche Systemstimmen können Online-Dienste nutzen.
+## Datenschutz
 
-## Neu in 1.5
+Musik, Ton und Text bleiben auf dem Gerät. Stimmtrennung, Lippen und Gefühle werden dort berechnet. Eine Sperre (Content Security Policy) verhindert, dass die Seite Daten an fremde Adressen schickt.
 
-- Starke Bühnenmimik beim Singen, abschaltbar
-- Augen schließen sich bei langen, kräftigen Tönen ganz
-- Weiches Blinzeln, weiter geöffneter Mund, rundere Form bei O und U
-- Die Begrüßung verändert die Kalibrierung nicht mehr
+## Neu seit 1.5
+
+- Mimik nach Bildvorlagen: 15 Gefühle, natürliches Lächeln und natürliche Freude
+- Lachen auf Knopfdruck
+- Runder Mund beim Singen
+- Festes Gebiss: Die Lippen bewegen sich vor den Zähnen
+- Eigener Knopf „Lächeln“ mit Regler
+- Musikordner mit Wiedergabeliste
+- Worterkennung über den Browser entfernt
 
 ## Grundlage
 
