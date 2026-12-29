@@ -1,4 +1,4 @@
-# Astrid 1.9.4
+# Astrid 1.9.6
 
 Sprechender und singender Avatar in einer einzigen HTML-Datei. Lippen, Augen, Brauen und Kopf folgen dem Ton.
 
@@ -9,7 +9,7 @@ Sprechender und singender Avatar in einer einzigen HTML-Datei. Lippen, Augen, Br
 - In Chrome oder Edge auf „Astrid als App installieren“ tippen, oder im Browser-Menü „App installieren“ wählen.
 - Die Begrüßung läuft danach auch ohne Internet. Die Stimmtrennung (rund 34 MB) wird beim ersten Lied geladen und dann gespeichert.
 
-**Als einzelne Datei:** `Astrid_1_9_4.html` herunterladen und am PC in Chrome oder Edge öffnen.
+**Als einzelne Datei:** `Astrid_1_9_6.html` herunterladen und am PC in Chrome oder Edge öffnen.
 
 ## Tonquellen
 
@@ -17,7 +17,7 @@ Sprechender und singender Avatar in einer einzigen HTML-Datei. Lippen, Augen, Br
 - **Musikordner:** ganzen Ordner samt Unterordnern abspielen, mit Titelliste, Zufall und Wiederholen
 - **Mikrofon:** live mitsprechen oder mitsingen
 - **Tab-Ton:** Ton eines anderen Browser-Tabs, nur am PC in Chrome oder Edge
-- **Text:** Vorlesen mit einer Stimme, die auf dem Gerät gespeichert ist
+- **Text:** Vorlesen mit einer Stimme, die auf dem Gerät gespeichert ist. Lippen nach deutschen Lautregeln, mit Lesemarke zum Weiterlesen
 
 ## Datenschutz
 
