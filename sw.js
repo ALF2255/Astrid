@@ -1,6 +1,6 @@
 // Seite: zuerst aus dem Netz, sonst aus dem Speicher. Bilder und Modelle: zuerst aus dem Speicher.
 // Bei geänderten Bildern oder Modellen CACHE hochzählen.
-const CACHE = 'astrid-app-2';
+const CACHE = 'astrid-app-3';
 const KERN = ['./', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'bilder/portraet.png', 'bilder/oberkoerper.png', 'bilder/mund-offen.png', 'bilder/augen-zu.png', 'daten/mundnetz.json', 'daten/probe.mp3'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(KERN)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n.startsWith('astrid-app-') && n !== CACHE).map(n => caches.delete(n)))).then(() => self.clients.claim())));
